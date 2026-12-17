@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Henrique S. Araújo — Desenvolvedor Full Stack</title>
-  <meta name="description" content="Portfólio de Henrique S. Araújo, desenvolvedor full stack em Sumaré/SP. Criador do Laurus, plataforma SaaS modular em produção. TypeScript, Next.js, Node.js e PostgreSQL.">
+  <meta name="description" content="Portfólio de Henrique S. Araújo, desenvolvedor full stack em Sumaré/SP. Criador do Laurus, SaaS multi-tenant em produção com Next.js 16, React 19, TypeScript, Prisma 7 e PostgreSQL, com deploy automatizado via Docker e GitHub Actions.">
   <meta name="author" content="Henrique S. Araújo">
-  <meta name="theme-color" content="#0b1220">
+  <meta name="theme-color" content="#0b1a2d">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -19,9 +19,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317304e'/%3E%3Cpath d='M42 12c-10 1-20 7-24 18-3 8-1 16 3 22 1-12 6-22 14-29-7 9-11 19-12 30 12 1 21-6 24-17 2-8 0-16-5-24z' fill='%23b38749'/%3E%3C/svg%3E">
 </head>
 <body>
   <a class="skip-link" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
@@ -29,7 +29,7 @@
   <header class="site-header" id="topo">
     <div class="container header-inner">
       <a class="brand" href="#topo" aria-label="Henrique S. Araújo — início">
-        <span class="brand-mark" aria-hidden="true">H</span>
+        <span class="brand-mark" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 64 64" fill="currentColor"><path d="M42 6c-11 1-22 8-26 20-3 9-1 18 3 24 1-13 7-24 15-32-8 10-12 21-13 33 13 1 23-7 26-19 2-9 0-18-5-26z"/></svg></span>
         <span class="brand-name">Henrique S. Araújo</span>
       </a>
       <nav class="main-nav" aria-label="Navegação principal">
@@ -58,18 +58,19 @@
           <span data-i18n="hero_status">Aberto a vagas júnior full stack e estágio · remoto ou híbrido</span>
         </p>
         <h1 class="reveal">Henrique S. Araújo</h1>
-        <p class="hero-role reveal" data-i18n="hero_role">Desenvolvedor Full Stack</p>
+        <p class="hero-role reveal" data-i18n="hero_role">Desenvolvedor <em>Full Stack</em></p>
         <p class="hero-pitch reveal" data-i18n="hero_pitch">
           Construo produtos web completos — do banco de dados à interface. Meu projeto principal é o
           <strong>Laurus</strong>, uma plataforma SaaS modular que criei sozinho e que já está em produção.
         </p>
         <ul class="hero-stack reveal" aria-label="Stack principal">
           <li>TypeScript</li>
-          <li>Next.js</li>
-          <li>React</li>
+          <li>Next.js 16</li>
+          <li>React 19</li>
           <li>Node.js</li>
           <li>PostgreSQL</li>
-          <li>Prisma</li>
+          <li>Prisma 7</li>
+          <li>Docker</li>
         </ul>
         <div class="hero-ctas reveal">
           <a class="btn btn-primary" href="https://uselaurus.com" target="_blank" rel="noopener noreferrer">
@@ -95,14 +96,15 @@
     </section>
 
     <!-- ============ LAURUS CASE STUDY ============ -->
-    <section class="section" id="laurus">
+    <section class="section section-dark" id="laurus">
       <div class="container">
         <div class="section-head reveal">
           <p class="section-eyebrow" data-i18n="laurus_eyebrow">Estudo de caso · Projeto em destaque</p>
           <h2>Laurus <span class="badge-live" data-i18n="laurus_badge">em produção</span></h2>
           <p class="section-lead" data-i18n="laurus_lead">
-            Plataforma SaaS modular que conecta hospedagem, salão e delivery em uma única operação.
-            Projetei e construí o produto inteiro sozinho — ele evoluiu do meu projeto anterior, o Hotel SaaS PMS.
+            SaaS multi-tenant que conecta hospedagem, salão, delivery e cobrança em uma única operação.
+            Projetei e construí o produto inteiro sozinho — ele evoluiu do meu projeto anterior, o Hotel SaaS PMS —
+            com deploy automatizado em produção e mais de 360 commits de evolução contínua.
           </p>
         </div>
 
@@ -121,6 +123,7 @@
               Uma operação só, direto no navegador: reservas, governança e financeiro no mesmo painel;
               mesas, comandas e caixa do salão com conferência de turno; pedidos de delivery que alertam
               o painel até serem aceitos; e o consumo do salão lançado direto na conta do hóspede.
+              Empresas entram por onboarding com aprovação e acessam os módulos contratados.
               Cada módulo funciona sozinho — e fica melhor junto.
             </p>
           </article>
@@ -166,36 +169,34 @@
         <h3 class="subhead reveal" data-i18n="laurus_eng_title">Destaques de engenharia</h3>
         <div class="eng-grid">
           <article class="eng-card reveal">
-            <h4 data-i18n="eng_1_title">Arquitetura modular</h4>
-            <p data-i18n="eng_1_text">Módulos independentes que se integram quando ativados juntos, com configuração por empresa — cada operação cadastra suas unidades, produtos e equipe.</p>
+            <h4 data-i18n="eng_1_title">Arquitetura modular multi-tenant</h4>
+            <p data-i18n="eng_1_text">Módulos de PMS, POS, delivery, billing e pagamentos sobre PostgreSQL multi-schema (auth, pms, pos, delivery, billing, payments), com dados isolados por empresa e configuração por tenant.</p>
           </article>
           <article class="eng-card reveal">
-            <h4 data-i18n="eng_2_title">Permissões por cargo (RBAC)</h4>
-            <p data-i18n="eng_2_text">Cada pessoa vê e faz só o que o cargo permite — dono, gerente, recepção, caixa e garçom — com controle de acesso em toda a plataforma.</p>
+            <h4 data-i18n="eng_2_title">RBAC validado no servidor</h4>
+            <p data-i18n="eng_2_text">Permissões por cargo checadas no servidor a cada ação, com matriz de permissões documentada — e ações sensíveis, como excluir um hóspede, exigem reconfirmar a senha.</p>
           </article>
           <article class="eng-card reveal">
-            <h4 data-i18n="eng_3_title">Auditoria completa</h4>
-            <p data-i18n="eng_3_text">Quem fez o quê e quando fica registrado: fechamentos de turno, check-ins e lançamentos com rastreabilidade de ponta a ponta.</p>
+            <h4 data-i18n="eng_3_title">Segurança e auditoria</h4>
+            <p data-i18n="eng_3_text">Trilha de auditoria de quem fez o quê e quando, sessões invalidadas ao trocar a senha, reset com token hasheado e validade curta, rate limit nas rotas públicas e auditorias internas de segurança com correções aplicadas.</p>
           </article>
           <article class="eng-card reveal">
-            <h4 data-i18n="eng_4_title">Alertas em tempo real</h4>
-            <p data-i18n="eng_4_text">Pedidos de delivery tocam no painel a cada poucos segundos até serem aceitos, reduzindo pedidos perdidos na operação.</p>
+            <h4 data-i18n="eng_4_title">Delivery conectado</h4>
+            <p data-i18n="eng_4_text">Cardápio público por loja, checkout online e rastreio de pedidos, com alertas no painel até o aceite e integração via webhook com reconciliação de pedidos.</p>
           </article>
           <article class="eng-card reveal">
-            <h4 data-i18n="eng_5_title">Cobrança por comissão</h4>
-            <p data-i18n="eng_5_text">Sem mensalidade: a plataforma cobra apenas sobre o valor transacionado, com ativação e desativação de módulos a qualquer momento.</p>
+            <h4 data-i18n="eng_5_title">Financeiro transacional e testado</h4>
+            <p data-i18n="eng_5_text">Transações de banco nos fluxos de fólio, caixa e pagamentos, credenciais de gateway criptografadas e testes unitários (Vitest) nas regras de taxas, roteamento, split e repasses — a arquitetura de pagamentos está pronta para integração com gateways.</p>
           </article>
           <article class="eng-card reveal">
-            <h4 data-i18n="eng_6_title">Responsivo, sem instalação</h4>
-            <p data-i18n="eng_6_text">Roda no navegador em computador, tablet e celular — pensado para o dia a dia de quem opera, com menos telas para aprender.</p>
+            <h4 data-i18n="eng_6_title">Deploy automatizado em produção</h4>
+            <p data-i18n="eng_6_text">GitHub Actions publica a cada push: build standalone do Next.js em Docker, rodando em nuvem Oracle. No dia a dia, roda no navegador em computador, tablet e celular, sem instalação.</p>
           </article>
         </div>
 
         <div class="case-footer reveal">
-          <!-- TODO (Henry): confirmar a stack do Laurus antes de publicar.
-               Linha atual herdada do Hotel SaaS PMS: Next.js · TypeScript · Prisma · Tailwind CSS · PostgreSQL -->
-          <p class="stack-line"><span data-i18n="laurus_stack_label">Stack</span>: Next.js · TypeScript · Prisma · Tailwind CSS · PostgreSQL</p>
-          <p class="case-note" data-i18n="laurus_note">Status: em produção (Alpha), em evolução constante.</p>
+          <p class="stack-line"><span data-i18n="laurus_stack_label">Stack</span>: Next.js 16 · React 19 · TypeScript · Node.js · Prisma 7 · PostgreSQL · Tailwind CSS 4 · NextAuth · Docker · Oracle Cloud</p>
+          <p class="case-note" data-i18n="laurus_note">Status: em produção, em evolução constante. Roadmap atual: CI com gates de qualidade, migrations versionadas e integração com gateway de pagamento real.</p>
           <a class="btn btn-primary" href="https://uselaurus.com" target="_blank" rel="noopener noreferrer">
             <span data-i18n="cta_visit">Visitar uselaurus.com</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
@@ -246,6 +247,17 @@
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
             </a>
           </article>
+          <article class="project-card reveal">
+            <div class="project-top">
+              <h3 data-i18n="proj4_title">Zun — ecossistema de delivery</h3>
+              <span class="project-tag">TypeScript · React Native</span>
+            </div>
+            <p data-i18n="proj4_text">Conjunto de aplicações de delivery em evolução: web do cliente, app do motorista, painel e área do lojista, backend e app mobile do cliente em React Native/Expo conectado ao ecossistema Laurus.</p>
+            <a class="project-link" href="https://github.com/henrykhsa" target="_blank" rel="noopener noreferrer">
+              <span data-i18n="proj_link4">Ver no GitHub</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+            </a>
+          </article>
         </div>
       </div>
     </section>
@@ -263,7 +275,8 @@
             <ul class="chips">
               <li>TypeScript</li><li>JavaScript</li><li>React</li><li>Next.js</li>
               <li>Node.js</li><li>PostgreSQL</li><li>MySQL</li><li>Prisma</li>
-              <li>Tailwind CSS</li><li>REST APIs</li><li>Git / GitHub</li>
+              <li>Tailwind CSS</li><li>REST APIs</li><li>Server Actions</li>
+              <li>Docker</li><li>GitHub Actions</li><li>Vitest</li><li>Git / GitHub</li>
             </ul>
           </div>
           <div class="skill-group reveal">
